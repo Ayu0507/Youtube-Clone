@@ -1,0 +1,71 @@
+.sidebar{
+  position:fixed;
+  left:10px;
+  bottom:0;
+  top:100px;
+  display: flex;
+  flex-direction: column;
+  width:50;
+}
+div.home{
+  width:50px;
+  padding-left:20px;
+  
+}
+.home{
+  width:30px;
+  margin-top: 10px;
+  
+}
+.home:hover{
+  cursor: pointer;
+  background-color: rgb(225, 222, 222);
+  padding-right:20px;
+  border-radius: 20px;
+}
+.shorts{
+   width:30px;
+   margin-top: 10px;
+}
+.shorts:hover{
+  cursor: pointer;
+  background-color: rgb(225, 222, 222);
+}
+div.shorts{
+  width:50px;
+  padding-left:20px;
+  padding-right:20px;
+  border-radius: 20px;
+}
+.subscription{
+  width:30px;
+  margin-top: 10px;
+}
+.subscription:hover{
+  cursor: pointer;
+  background-color: rgb(225, 222, 222);
+}
+div.subscription{
+  width:50px;
+  padding-left:20px;
+  padding-right:20px;
+  border-radius: 20px;
+}
+.user{
+   width:30px;
+  margin-top: 10px;
+}
+.user:hover{
+cursor: pointer;
+background-color: rgb(225, 222, 222);
+}
+div.user{
+  width:50px;
+  padding-left:20px;
+    padding-right:10px;
+    border-radius: 20px;
+}
+.sub{
+  display:flex;
+  justify-content: center;
+}
